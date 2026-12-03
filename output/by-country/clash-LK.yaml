@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - TanXi
   type: vless
-  server: support.zoom.us
+  server: 104.18.33.45
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -58,7 +58,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 05 - TanXi
   type: vless
-  server: 170.114.45.6
+  server: 104.18.37.228
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -71,7 +71,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 06 - TanXi
   type: vless
-  server: support.zoom.us
+  server: 172.64.155.209
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -84,7 +84,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 07 - TanXi
   type: vless
-  server: 170.114.45.6
+  server: 104.18.41.190
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -97,7 +97,7 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 08 - TanXi
   type: vless
-  server: 104.18.30.133
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -123,7 +123,137 @@ proxies:
       Host: free.nadun.store
 - name: 🇱🇰 LK 10 - TanXi
   type: vless
+  server: 172.64.154.211
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 11 - TanXi
+  type: vless
+  server: 170.114.45.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 12 - TanXi
+  type: vless
+  server: 104.18.32.47
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 13 - TanXi
+  type: vless
   server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 14 - TanXi
+  type: vless
+  server: 172.64.150.28
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 15 - TanXi
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 16 - TanXi
+  type: vless
+  server: 170.114.46.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 17 - TanXi
+  type: vless
+  server: 172.64.146.66
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 18 - TanXi
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 19 - TanXi
+  type: vless
+  server: support.zoom.us
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 20 - TanXi
+  type: vless
+  server: 104.18.30.133
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -149,6 +279,16 @@ proxy-groups:
   - 🇱🇰 LK 08 - TanXi
   - 🇱🇰 LK 09 - TanXi
   - 🇱🇰 LK 10 - TanXi
+  - 🇱🇰 LK 11 - TanXi
+  - 🇱🇰 LK 12 - TanXi
+  - 🇱🇰 LK 13 - TanXi
+  - 🇱🇰 LK 14 - TanXi
+  - 🇱🇰 LK 15 - TanXi
+  - 🇱🇰 LK 16 - TanXi
+  - 🇱🇰 LK 17 - TanXi
+  - 🇱🇰 LK 18 - TanXi
+  - 🇱🇰 LK 19 - TanXi
+  - 🇱🇰 LK 20 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -164,5 +304,15 @@ proxy-groups:
   - 🇱🇰 LK 08 - TanXi
   - 🇱🇰 LK 09 - TanXi
   - 🇱🇰 LK 10 - TanXi
+  - 🇱🇰 LK 11 - TanXi
+  - 🇱🇰 LK 12 - TanXi
+  - 🇱🇰 LK 13 - TanXi
+  - 🇱🇰 LK 14 - TanXi
+  - 🇱🇰 LK 15 - TanXi
+  - 🇱🇰 LK 16 - TanXi
+  - 🇱🇰 LK 17 - TanXi
+  - 🇱🇰 LK 18 - TanXi
+  - 🇱🇰 LK 19 - TanXi
+  - 🇱🇰 LK 20 - TanXi
 rules:
 - MATCH,PROXIES
