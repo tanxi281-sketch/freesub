@@ -31,13 +31,6 @@ proxies:
     headers:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 03 - TanXi
-  type: ss
-  server: 151.241.19.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 阿联酋 (UAE) 04 - TanXi
   type: vless
   server: 95.174.68.188
   port: 14430
@@ -50,12 +43,19 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 05 - TanXi
+- name: 🇦🇪 阿联酋 (UAE) 04 - TanXi
   type: ss
-  server: 151.241.19.29
+  server: 151.241.19.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 05 - TanXi
+  type: ss
+  server: 89.125.151.127
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
   udp: true
 - name: 🇦🇪 阿联酋 (UAE) 06 - TanXi
   type: vless
@@ -71,22 +71,15 @@ proxies:
     headers:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 07 - TanXi
-  type: vless
-  server: static.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: static.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: static.plumstatic.com
-- name: 🇦🇪 阿联酋 (UAE) 08 - TanXi
   type: ss
   server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 08 - TanXi
+  type: ss
+  server: 151.241.19.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -119,12 +112,25 @@ proxies:
       Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 11 - TanXi
   type: ss
-  server: 89.125.151.127
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 2RXtncRmxOCPnNJvr9E2Ko
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇪 阿联酋 (UAE) 12 - TanXi
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
+- name: 🇦🇪 阿联酋 (UAE) 13 - TanXi
   type: vless
   server: 217.60.147.54
   port: 443
@@ -150,6 +156,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 10 - TanXi
   - 🇦🇪 阿联酋 (UAE) 11 - TanXi
   - 🇦🇪 阿联酋 (UAE) 12 - TanXi
+  - 🇦🇪 阿联酋 (UAE) 13 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -167,5 +174,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 10 - TanXi
   - 🇦🇪 阿联酋 (UAE) 11 - TanXi
   - 🇦🇪 阿联酋 (UAE) 12 - TanXi
+  - 🇦🇪 阿联酋 (UAE) 13 - TanXi
 rules:
 - MATCH,PROXIES
