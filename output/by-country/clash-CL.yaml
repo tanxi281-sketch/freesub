@@ -4,26 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇮 FI 01 - TanXi
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+- name: 🇨🇱 CL 01 - TanXi
+  type: vmess
+  server: 170.239.86.176
+  port: 40708
+  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: hy.cksurge.ir
+  network: ws
+  ws-opts:
+    path: /arki
+    headers:
+      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇮 FI 01 - TanXi
+  - 🇨🇱 CL 01 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮 FI 01 - TanXi
+  - 🇨🇱 CL 01 - TanXi
 rules:
 - MATCH,PROXIES

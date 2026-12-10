@@ -18,24 +18,8 @@ proxies:
   ws-opts:
     path: /
     headers:
-      Host: 156.245.232.239
+      Host: ''
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - TanXi
-  type: vless
-  server: 91.199.84.134
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: speedtest.net
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - TanXi
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - TanXi
   type: vmess
   server: 156.245.232.239
   port: 35043
@@ -47,31 +31,16 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /
+    path: ''
     headers:
       Host: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - TanXi
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - TanXi
   type: ss
-  server: 38.207.142.92
-  port: 3443
-  cipher: chacha20-ietf-poly1305
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - TanXi
-  type: vmess
-  server: 0:0:0:0:0:ffff:8d0b:9561
-  port: 666
-  uuid: rootface
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /tg@rootface
-    headers:
-      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -80,9 +49,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01 - TanXi
   - 🇭🇰 中国香港 (Hong Kong) 02 - TanXi
   - 🇭🇰 中国香港 (Hong Kong) 03 - TanXi
-  - 🇭🇰 中国香港 (Hong Kong) 04 - TanXi
-  - 🇭🇰 中国香港 (Hong Kong) 05 - TanXi
-  - 🇭🇰 中国香港 (Hong Kong) 06 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -91,8 +57,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 01 - TanXi
   - 🇭🇰 中国香港 (Hong Kong) 02 - TanXi
   - 🇭🇰 中国香港 (Hong Kong) 03 - TanXi
-  - 🇭🇰 中国香港 (Hong Kong) 04 - TanXi
-  - 🇭🇰 中国香港 (Hong Kong) 05 - TanXi
-  - 🇭🇰 中国香港 (Hong Kong) 06 - TanXi
 rules:
 - MATCH,PROXIES
