@@ -6,15 +6,46 @@ log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - TanXi
   type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
 - name: 🇩🇪 德国 (Germany) 02 - TanXi
+  type: vless
+  server: 46.62.152.237
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hy.cksurge.ir
+- name: 🇩🇪 德国 (Germany) 03 - TanXi
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 04 - TanXi
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇩🇪 德国 (Germany) 05 - TanXi
   type: vmess
-  server: 185.177.229.95
+  server: 193.108.117.61
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -22,60 +53,24 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 03 - TanXi
-  type: vless
-  server: 104.17.145.43
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 04 - TanXi
-  type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 05 - TanXi
-  type: vless
-  server: 46.202.30.193
-  port: 443
-  uuid: 536b3bb6-5c30-4db6-9036-eda873c01767
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: worker3.tacemor185.workers.dev
-  network: ws
-  ws-opts:
-    path: /PRqCczzbfWhvkKK6
-    headers:
-      Host: worker3.tacemor185.workers.dev
+  servername: xmfhlpy.com
 - name: 🇩🇪 德国 (Germany) 06 - TanXi
   type: vless
-  server: 45.131.4.255
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: xray-vless.apps.opsily.com
+  port: 443
+  uuid: 9c4e1a7b-3f2d-4b8e-9a1c-6d5e4f3a2b10
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: xray-vless.apps.opsily.com
   network: ws
   ws-opts:
-    path: /
+    path: /vless
     headers:
-      Host: site.check-looks.space
+      Host: xray-vless.apps.opsily.com
 - name: 🇩🇪 德国 (Germany) 07 - TanXi
   type: vless
-  server: 172.64.150.13
+  server: 104.17.145.145
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -100,15 +95,20 @@ proxies:
   servername: ''
 - name: 🇩🇪 德国 (Germany) 09 - TanXi
   type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  server: 104.18.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
   tls: false
   skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
 - name: 🇩🇪 德国 (Germany) 10 - TanXi
   type: vless
-  server: 162.159.152.118
+  server: 45.131.4.255
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -122,6 +122,48 @@ proxies:
       Host: site.check-looks.space
 - name: 🇩🇪 德国 (Germany) 11 - TanXi
   type: vless
+  server: 179.254.166.6
+  port: 443
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: voucherportal.cleanfoodshop.org
+  network: ws
+  ws-opts:
+    path: /media/ws/
+    headers:
+      Host: 179.254.166.6
+- name: 🇩🇪 德国 (Germany) 12 - TanXi
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: st3b6e5.rumedia-cdn.com
+- name: 🇩🇪 德国 (Germany) 13 - TanXi
+  type: vless
+  server: 104.24.9.103
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 14 - TanXi
+  type: vless
   server: 172.64.150.13
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
@@ -134,84 +176,29 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 12 - TanXi
-  type: vmess
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 13 - TanXi
-  type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: st3b6e5.rumedia-cdn.com
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: 🇩🇪 德国 (Germany) 14 - TanXi
-  type: vmess
-  server: 178.105.180.142
-  port: 4443
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇩🇪 德国 (Germany) 15 - TanXi
-  type: vmess
-  server: 185.177.229.95
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 136.176.66.193
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇩🇪 德国 (Germany) 16 - TanXi
-  type: vmess
-  server: 62.60.217.179
-  port: 7777
-  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 57.129.41.216
+  port: 80
+  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
+    path: /vless/
     headers:
-      Host: ''
+      Host: OV-Germany1.09vpn.com
 - name: 🇩🇪 德国 (Germany) 17 - TanXi
   type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: st3b6e5.rumedia-cdn.com
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: 🇩🇪 德国 (Germany) 18 - TanXi
-  type: vless
-  server: 91.107.188.129
+  server: 172.64.150.205
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -220,95 +207,12 @@ proxies:
   servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: 91.107.188.129
-- name: 🇩🇪 德国 (Germany) 19 - TanXi
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 20 - TanXi
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 21 - TanXi
-  type: ss
-  server: 185.176.204.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 22 - TanXi
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 18 - TanXi
   type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hy.cksurge.ir
-- name: 🇩🇪 德国 (Germany) 23 - TanXi
-  type: vless
-  server: 198.202.211.1
-  port: 2096
-  uuid: da252e28-741d-41d5-b6c6-c0a515962173
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: zyx4stgz71g3etl.zuga36jzvs.workers.dev
-  network: ws
-  ws-opts:
-    path: /eyJqdW5rIjoidUJSNEdPeWpZQWwwcyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
-    headers:
-      Host: zyx4stgz71g3etl.zuga36jzvs.workers.dev
-- name: 🇩🇪 德国 (Germany) 24 - TanXi
-  type: vless
-  server: c3c488t.de27.hopnode.icu
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-  servername: c3c488t.de27.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 25 - TanXi
-  type: vless
-  server: c3c488t.de27.hopnode.icu
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-  servername: c3c488t.de27.hopnode.icu
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 26 - TanXi
-  type: ss
-  server: 13.38.64.168
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 27 - TanXi
-  type: vless
-  server: 104.17.145.145
+  server: 172.64.150.13
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -320,7 +224,110 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 28 - TanXi
+- name: 🇩🇪 德国 (Germany) 19 - TanXi
+  type: vless
+  server: 46.4.48.43
+  port: 443
+  uuid: 9c4e1a7b-3f2d-4b8e-9a1c-6d5e4f3a2b10
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xray-vless.apps.opsily.com
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: xray-vless.apps.opsily.com
+- name: 🇩🇪 德国 (Germany) 20 - TanXi
+  type: ss
+  server: 136.176.66.193
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: SWBJ2eOCrLJkAAA
+  udp: true
+- name: 🇩🇪 德国 (Germany) 21 - TanXi
+  type: vless
+  server: 83.243.86.189
+  port: 443
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
+  servername: www.tradingview.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 22 - TanXi
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: st3b6e5.rumedia-cdn.com
+- name: 🇩🇪 德国 (Germany) 23 - TanXi
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: 191.217.215.228
+- name: 🇩🇪 德国 (Germany) 24 - TanXi
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 25 - TanXi
+  type: vless
+  server: 162.159.152.118
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 26 - TanXi
+  type: vless
+  server: 172.64.150.13
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 27 - TanXi
   type: vmess
   server: 193.108.119.87
   port: 1270
@@ -331,9 +338,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇩🇪 德国 (Germany) 28 - TanXi
+  type: vless
+  server: 104.17.3.81
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
 - name: 🇩🇪 德国 (Germany) 29 - TanXi
   type: vmess
-  server: 193.108.117.61
+  server: 185.177.229.95
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -358,270 +379,39 @@ proxies:
       Host: site.check-looks.space
 - name: 🇩🇪 德国 (Germany) 31 - TanXi
   type: vless
-  server: 45.131.4.255
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 46.62.152.237
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
+  servername: hy.cksurge.ir
 - name: 🇩🇪 德国 (Germany) 32 - TanXi
-  type: ss
-  server: 18.195.253.192
+  type: vless
+  server: c3c488t.de27.hopnode.icu
   port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 33 - TanXi
-  type: vless
-  server: 104.17.3.81
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 34 - TanXi
-  type: vless
-  server: 45.135.235.255
-  port: 443
-  uuid: 4dd8d557-dbe3-4c6f-a3ee-168da9a03d1b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: worker3.paneger955.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.paneger955.workers.dev
-- name: 🇩🇪 德国 (Germany) 35 - TanXi
-  type: vmess
-  server: 216.106.187.137
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: avgobeat.org
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-- name: 🇩🇪 德国 (Germany) 36 - TanXi
-  type: vless
-  server: 104.24.9.103
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 37 - TanXi
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: 2ef30a82-2f35-42a7-8908-da4b6124f293
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: worker3.jiyaho8345.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.jiyaho8345.workers.dev
-- name: 🇩🇪 德国 (Germany) 38 - TanXi
-  type: vless
-  server: london1.herfeishoo20.com
-  port: 443
-  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: london1.herfeishoo20.com
-- name: 🇩🇪 德国 (Germany) 39 - TanXi
-  type: vless
-  server: 162.159.152.118
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 40 - TanXi
-  type: vless
-  server: 179.254.166.6
-  port: 443
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: voucherportal.cleanfoodshop.org
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: 179.254.166.6
-- name: 🇩🇪 德国 (Germany) 41 - TanXi
-  type: vless
-  server: 159.195.207.238
-  port: 49313
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 42 - TanXi
-  type: vless
-  server: 46.202.30.193
-  port: 443
-  uuid: 536b3bb6-5c30-4db6-9036-eda873c01767
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: worker3.tacemor185.workers.dev
-  network: ws
-  ws-opts:
-    path: /PRqCczzbfWhvkKK6
-    headers:
-      Host: worker3.tacemor185.workers.dev
-- name: 🇩🇪 德国 (Germany) 43 - TanXi
-  type: ss
-  server: 185.176.204.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 44 - TanXi
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hy.cksurge.ir
-- name: 🇩🇪 德国 (Germany) 45 - TanXi
-  type: vless
-  server: xray-vless.apps.opsily.com
-  port: 443
-  uuid: 9c4e1a7b-3f2d-4b8e-9a1c-6d5e4f3a2b10
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xray-vless.apps.opsily.com
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: xray-vless.apps.opsily.com
-- name: 🇩🇪 德国 (Germany) 46 - TanXi
-  type: ss
-  server: 213.202.208.199
-  port: 5000
-  cipher: aes-256-gcm
-  password: Y6R9pAtvxxzmGC
-  udp: true
-- name: 🇩🇪 德国 (Germany) 47 - TanXi
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hy.cksurge.ir
-- name: 🇩🇪 德国 (Germany) 48 - TanXi
-  type: vless
-  server: 191.217.215.228
-  port: 2096
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: st3b6e5.rumedia-cdn.com
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-    headers:
-      Host: 191.217.215.228
-- name: 🇩🇪 德国 (Germany) 49 - TanXi
-  type: vless
-  server: 83.243.86.189
-  port: 443
-  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
-  servername: www.tradingview.com
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+  servername: c3c488t.de27.hopnode.icu
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 50 - TanXi
+- name: 🇩🇪 德国 (Germany) 33 - TanXi
   type: vless
-  server: 172.67.68.132
-  port: 2083
-  uuid: f72a1c13-8f4d-41f8-b481-4b1f753b1f8f
+  server: 104.26.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
   network: ws
   ws-opts:
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    path: /rain1226
     headers:
-      Host: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
-- name: 🇩🇪 德国 (Germany) 51 - TanXi
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 52 - TanXi
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: hy.cksurge.ir
-- name: 🇩🇪 德国 (Germany) 53 - TanXi
+      Host: eu02.123450908.xyz
+- name: 🇩🇪 德国 (Germany) 34 - TanXi
   type: vless
   server: 216.106.187.170
   port: 443
@@ -630,92 +420,12 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: kuruish.org
-- name: 🇩🇪 德国 (Germany) 54 - TanXi
+- name: 🇩🇪 德国 (Germany) 35 - TanXi
   type: ss
-  server: 35.180.136.35
+  server: 13.36.169.59
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 55 - TanXi
-  type: ss
-  server: 18.132.35.164
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 56 - TanXi
-  type: vless
-  server: 1y1q6-de2.happy-cozy.com
-  port: 443
-  uuid: b8eeb3e8-0049-5247-e2d1-cc1f3bb81928
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 7cpxvlf8aR8zwd5mTky86J0oR135SJZ6u6FV59S_SSU
-  servername: deepl.com
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 57 - TanXi
-  type: vless
-  server: 93.152.217.175
-  port: 443
-  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: insightfailover.ratethatrestaurant.org
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: 93.152.217.175
-- name: 🇩🇪 德国 (Germany) 58 - TanXi
-  type: vless
-  server: 57.129.41.216
-  port: 80
-  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: OV-Germany1.09vpn.com
-- name: 🇩🇪 德国 (Germany) 59 - TanXi
-  type: vmess
-  server: 185.177.229.95
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 60 - TanXi
-  type: vless
-  server: 216.106.187.170
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kuruish.org
-- name: 🇩🇪 德国 (Germany) 61 - TanXi
-  type: ss
-  server: 136.176.66.193
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: SWBJ2eOCrLJkAAA
-  udp: true
-- name: 🇩🇪 德国 (Germany) 62 - TanXi
-  type: ss
-  server: 18.202.222.229
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -757,33 +467,6 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 33 - TanXi
   - 🇩🇪 德国 (Germany) 34 - TanXi
   - 🇩🇪 德国 (Germany) 35 - TanXi
-  - 🇩🇪 德国 (Germany) 36 - TanXi
-  - 🇩🇪 德国 (Germany) 37 - TanXi
-  - 🇩🇪 德国 (Germany) 38 - TanXi
-  - 🇩🇪 德国 (Germany) 39 - TanXi
-  - 🇩🇪 德国 (Germany) 40 - TanXi
-  - 🇩🇪 德国 (Germany) 41 - TanXi
-  - 🇩🇪 德国 (Germany) 42 - TanXi
-  - 🇩🇪 德国 (Germany) 43 - TanXi
-  - 🇩🇪 德国 (Germany) 44 - TanXi
-  - 🇩🇪 德国 (Germany) 45 - TanXi
-  - 🇩🇪 德国 (Germany) 46 - TanXi
-  - 🇩🇪 德国 (Germany) 47 - TanXi
-  - 🇩🇪 德国 (Germany) 48 - TanXi
-  - 🇩🇪 德国 (Germany) 49 - TanXi
-  - 🇩🇪 德国 (Germany) 50 - TanXi
-  - 🇩🇪 德国 (Germany) 51 - TanXi
-  - 🇩🇪 德国 (Germany) 52 - TanXi
-  - 🇩🇪 德国 (Germany) 53 - TanXi
-  - 🇩🇪 德国 (Germany) 54 - TanXi
-  - 🇩🇪 德国 (Germany) 55 - TanXi
-  - 🇩🇪 德国 (Germany) 56 - TanXi
-  - 🇩🇪 德国 (Germany) 57 - TanXi
-  - 🇩🇪 德国 (Germany) 58 - TanXi
-  - 🇩🇪 德国 (Germany) 59 - TanXi
-  - 🇩🇪 德国 (Germany) 60 - TanXi
-  - 🇩🇪 德国 (Germany) 61 - TanXi
-  - 🇩🇪 德国 (Germany) 62 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -824,32 +507,5 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 33 - TanXi
   - 🇩🇪 德国 (Germany) 34 - TanXi
   - 🇩🇪 德国 (Germany) 35 - TanXi
-  - 🇩🇪 德国 (Germany) 36 - TanXi
-  - 🇩🇪 德国 (Germany) 37 - TanXi
-  - 🇩🇪 德国 (Germany) 38 - TanXi
-  - 🇩🇪 德国 (Germany) 39 - TanXi
-  - 🇩🇪 德国 (Germany) 40 - TanXi
-  - 🇩🇪 德国 (Germany) 41 - TanXi
-  - 🇩🇪 德国 (Germany) 42 - TanXi
-  - 🇩🇪 德国 (Germany) 43 - TanXi
-  - 🇩🇪 德国 (Germany) 44 - TanXi
-  - 🇩🇪 德国 (Germany) 45 - TanXi
-  - 🇩🇪 德国 (Germany) 46 - TanXi
-  - 🇩🇪 德国 (Germany) 47 - TanXi
-  - 🇩🇪 德国 (Germany) 48 - TanXi
-  - 🇩🇪 德国 (Germany) 49 - TanXi
-  - 🇩🇪 德国 (Germany) 50 - TanXi
-  - 🇩🇪 德国 (Germany) 51 - TanXi
-  - 🇩🇪 德国 (Germany) 52 - TanXi
-  - 🇩🇪 德国 (Germany) 53 - TanXi
-  - 🇩🇪 德国 (Germany) 54 - TanXi
-  - 🇩🇪 德国 (Germany) 55 - TanXi
-  - 🇩🇪 德国 (Germany) 56 - TanXi
-  - 🇩🇪 德国 (Germany) 57 - TanXi
-  - 🇩🇪 德国 (Germany) 58 - TanXi
-  - 🇩🇪 德国 (Germany) 59 - TanXi
-  - 🇩🇪 德国 (Germany) 60 - TanXi
-  - 🇩🇪 德国 (Germany) 61 - TanXi
-  - 🇩🇪 德国 (Germany) 62 - TanXi
 rules:
 - MATCH,PROXIES
