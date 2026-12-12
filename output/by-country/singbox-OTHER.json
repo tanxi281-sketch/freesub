@@ -6,14 +6,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - TanXi"
+        "🌐 其他地区 (Other) 01 - TanXi",
+        "🌐 其他地区 (Other) 02 - TanXi",
+        "🌐 其他地区 (Other) 03 - TanXi",
+        "🌐 其他地区 (Other) 04 - TanXi",
+        "🌐 其他地区 (Other) 05 - TanXi",
+        "🌐 其他地区 (Other) 06 - TanXi"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - TanXi"
+        "🌐 其他地区 (Other) 01 - TanXi",
+        "🌐 其他地区 (Other) 02 - TanXi",
+        "🌐 其他地区 (Other) 03 - TanXi",
+        "🌐 其他地区 (Other) 04 - TanXi",
+        "🌐 其他地区 (Other) 05 - TanXi",
+        "🌐 其他地区 (Other) 06 - TanXi"
       ],
       "url": "https://www.google.com/generate_204"
     },
