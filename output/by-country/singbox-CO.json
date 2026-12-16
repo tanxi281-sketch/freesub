@@ -6,14 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇷 GR 01 - TanXi"
+        "🇨🇴 CO 01 - TanXi",
+        "🇨🇴 CO 02 - TanXi",
+        "🇨🇴 CO 03 - TanXi"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇷 GR 01 - TanXi"
+        "🇨🇴 CO 01 - TanXi",
+        "🇨🇴 CO 02 - TanXi",
+        "🇨🇴 CO 03 - TanXi"
       ],
       "url": "https://www.google.com/generate_204"
     },
