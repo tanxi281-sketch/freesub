@@ -6,35 +6,49 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - TanXi
   type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 104.21.14.232
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: nuclear.us.kg
   network: ws
   ws-opts:
-    path: /
+    path: /free/1.226.227.169:50001
     headers:
-      Host: site.check-looks.space
+      Host: nuclear.us.kg
 - name: 🌐 其他地区 (Other) 02 - TanXi
   type: vless
-  server: 104.26.14.111
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  server: 172.67.160.192
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: site.check-looks.space
+  servername: nuclear.us.kg
   network: ws
   ws-opts:
-    path: /
+    path: /free/1.226.227.169:50001
     headers:
-      Host: site.check-looks.space
+      Host: nuclear.us.kg
 - name: 🌐 其他地区 (Other) 03 - TanXi
   type: vless
-  server: 188.114.98.0
+  server: 172.67.160.192
+  port: 443
+  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: nuclear.us.kg
+  network: ws
+  ws-opts:
+    path: /free/103.101.153.32:443
+    headers:
+      Host: nuclear.us.kg
+- name: 🌐 其他地区 (Other) 04 - TanXi
+  type: vless
+  server: 104.16.10.56
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -54,6 +68,7 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - TanXi
   - 🌐 其他地区 (Other) 02 - TanXi
   - 🌐 其他地区 (Other) 03 - TanXi
+  - 🌐 其他地区 (Other) 04 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +77,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - TanXi
   - 🌐 其他地区 (Other) 02 - TanXi
   - 🌐 其他地区 (Other) 03 - TanXi
+  - 🌐 其他地区 (Other) 04 - TanXi
 rules:
 - MATCH,PROXIES

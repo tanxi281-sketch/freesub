@@ -26,6 +26,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇯 TJ 03 - TanXi
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 186.241.190.8
+- name: 🇹🇯 TJ 04 - TanXi
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇯 TJ 05 - TanXi
+  type: vmess
+  server: 186.241.190.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 186.241.190.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +66,9 @@ proxy-groups:
   - AUTO
   - 🇹🇯 TJ 01 - TanXi
   - 🇹🇯 TJ 02 - TanXi
+  - 🇹🇯 TJ 03 - TanXi
+  - 🇹🇯 TJ 04 - TanXi
+  - 🇹🇯 TJ 05 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -40,5 +76,8 @@ proxy-groups:
   proxies:
   - 🇹🇯 TJ 01 - TanXi
   - 🇹🇯 TJ 02 - TanXi
+  - 🇹🇯 TJ 03 - TanXi
+  - 🇹🇯 TJ 04 - TanXi
+  - 🇹🇯 TJ 05 - TanXi
 rules:
 - MATCH,PROXIES

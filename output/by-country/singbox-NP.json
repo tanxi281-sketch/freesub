@@ -6,14 +6,28 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇵 NP 01 - TanXi"
+        "🇳🇵 NP 01 - TanXi",
+        "🇳🇵 NP 02 - TanXi",
+        "🇳🇵 NP 03 - TanXi",
+        "🇳🇵 NP 04 - TanXi",
+        "🇳🇵 NP 05 - TanXi",
+        "🇳🇵 NP 06 - TanXi",
+        "🇳🇵 NP 07 - TanXi",
+        "🇳🇵 NP 08 - TanXi"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇵 NP 01 - TanXi"
+        "🇳🇵 NP 01 - TanXi",
+        "🇳🇵 NP 02 - TanXi",
+        "🇳🇵 NP 03 - TanXi",
+        "🇳🇵 NP 04 - TanXi",
+        "🇳🇵 NP 05 - TanXi",
+        "🇳🇵 NP 06 - TanXi",
+        "🇳🇵 NP 07 - TanXi",
+        "🇳🇵 NP 08 - TanXi"
       ],
       "url": "https://www.google.com/generate_204"
     },
