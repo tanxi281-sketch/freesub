@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇲 TM 01 - TanXi"
+        "🇹🇲 TM 01 - TanXi",
+        "🇹🇲 TM 02 - TanXi"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇲 TM 01 - TanXi"
+        "🇹🇲 TM 01 - TanXi",
+        "🇹🇲 TM 02 - TanXi"
       ],
       "url": "https://www.google.com/generate_204"
     },
