@@ -80,7 +80,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 08 - TanXi
   type: vmess
   server: 217.119.143.10
@@ -102,7 +102,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇵🇭 PH 10 - TanXi
   type: vmess
   server: 217.119.143.10
