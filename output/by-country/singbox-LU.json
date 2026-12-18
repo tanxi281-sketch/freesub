@@ -7,7 +7,8 @@
       "outbounds": [
         "auto",
         "🇱🇺 LU 01 - TanXi",
-        "🇱🇺 LU 02 - TanXi"
+        "🇱🇺 LU 02 - TanXi",
+        "🇱🇺 LU 03 - TanXi"
       ]
     },
     {
@@ -15,7 +16,8 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇺 LU 01 - TanXi",
-        "🇱🇺 LU 02 - TanXi"
+        "🇱🇺 LU 02 - TanXi",
+        "🇱🇺 LU 03 - TanXi"
       ],
       "url": "https://www.google.com/generate_204"
     },
