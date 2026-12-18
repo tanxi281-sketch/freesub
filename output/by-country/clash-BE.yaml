@@ -6,45 +6,16 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - TanXi
   type: vmess
-  server: 82.152.192.79
-  port: 1270
+  server: 188.191.111.36
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.79
+  servername: ''
 - name: 🇧🇪 BE 02 - TanXi
-  type: vmess
-  server: 82.152.192.233
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 03 - TanXi
-  type: ss
-  server: 188.191.111.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 04 - TanXi
-  type: vmess
-  server: 82.152.192.118
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 05 - TanXi
   type: vmess
   server: 82.152.192.64
   port: 11371
@@ -55,9 +26,38 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇧🇪 BE 03 - TanXi
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.64
+- name: 🇧🇪 BE 04 - TanXi
+  type: vmess
+  server: 82.152.192.167
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.167
+- name: 🇧🇪 BE 05 - TanXi
+  type: ss
+  server: 188.191.111.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇧🇪 BE 06 - TanXi
   type: vmess
-  server: 188.191.111.8
+  server: 82.152.192.118
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,18 +68,18 @@ proxies:
   servername: None
 - name: 🇧🇪 BE 07 - TanXi
   type: vmess
-  server: 82.152.192.118
-  port: 1270
+  server: 188.191.111.46
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.118
+  servername: 188.191.111.46
 - name: 🇧🇪 BE 08 - TanXi
   type: vmess
-  server: 195.86.42.144
+  server: 82.152.192.233
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -87,76 +87,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇧🇪 BE 09 - TanXi
   type: vmess
-  server: 188.191.111.18
-  port: 1270
+  server: 82.152.192.43
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 188.191.111.18
+  servername: 82.152.192.43
 - name: 🇧🇪 BE 10 - TanXi
   type: vmess
-  server: 82.152.192.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.161
-- name: 🇧🇪 BE 11 - TanXi
-  type: vmess
-  server: 82.152.192.183
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.183
-- name: 🇧🇪 BE 12 - TanXi
-  type: vmess
-  server: 82.152.192.183
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.152.192.183
-- name: 🇧🇪 BE 13 - TanXi
-  type: vmess
-  server: 82.152.192.21
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 14 - TanXi
-  type: vmess
-  server: 82.152.192.183
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 15 - TanXi
-  type: vmess
-  server: 82.152.192.31
+  server: 188.191.111.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -165,7 +110,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 16 - TanXi
+- name: 🇧🇪 BE 11 - TanXi
+  type: vmess
+  server: 82.152.192.43
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 12 - TanXi
   type: vmess
   server: 82.152.192.92
   port: 11371
@@ -176,47 +132,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.152.192.92
-- name: 🇧🇪 BE 17 - TanXi
-  type: vmess
-  server: 188.191.111.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 18 - TanXi
-  type: vmess
-  server: 188.191.111.46
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 188.191.111.46
-- name: 🇧🇪 BE 19 - TanXi
-  type: vmess
-  server: 82.152.192.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 20 - TanXi
-  type: ss
-  server: 188.191.111.39
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇪 BE 21 - TanXi
+- name: 🇧🇪 BE 13 - TanXi
   type: vmess
   server: 82.152.192.118
   port: 1270
@@ -226,10 +142,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇧🇪 BE 22 - TanXi
+  servername: 82.152.192.118
+- name: 🇧🇪 BE 14 - TanXi
   type: vmess
-  server: 82.152.192.21
+  server: 82.152.192.50
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -237,8 +153,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.152.192.21
-- name: 🇧🇪 BE 23 - TanXi
+  servername: 82.152.192.50
+- name: 🇧🇪 BE 15 - TanXi
+  type: vmess
+  server: 82.152.192.79
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.79
+- name: 🇧🇪 BE 16 - TanXi
   type: vmess
   server: 82.152.192.92
   port: 11371
@@ -249,16 +176,49 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇪 BE 24 - TanXi
+- name: 🇧🇪 BE 17 - TanXi
+  type: vmess
+  server: 82.152.192.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.161
+- name: 🇧🇪 BE 18 - TanXi
+  type: vmess
+  server: 82.152.192.50
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.50
+- name: 🇧🇪 BE 19 - TanXi
+  type: vmess
+  server: 82.152.192.183
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.183
+- name: 🇧🇪 BE 20 - TanXi
   type: ss
-  server: 82.152.192.111
+  server: 188.191.111.29
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇪 BE 25 - TanXi
+- name: 🇧🇪 BE 21 - TanXi
   type: vmess
-  server: 188.191.111.46
+  server: 82.152.192.43
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -266,19 +226,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 188.191.111.46
-- name: 🇧🇪 BE 26 - TanXi
-  type: vmess
-  server: 82.152.192.77
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 27 - TanXi
+  servername: 82.152.192.43
+- name: 🇧🇪 BE 22 - TanXi
   type: vmess
   server: 82.152.192.161
   port: 1270
@@ -289,6 +238,127 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇧🇪 BE 23 - TanXi
+  type: vmess
+  server: 82.152.192.167
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 24 - TanXi
+  type: vmess
+  server: 188.191.111.18
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 188.191.111.18
+- name: 🇧🇪 BE 25 - TanXi
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 26 - TanXi
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇪 BE 27 - TanXi
+  type: vmess
+  server: 82.152.192.50
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.50
+- name: 🇧🇪 BE 28 - TanXi
+  type: vmess
+  server: 82.152.192.50
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 29 - TanXi
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.21
+- name: 🇧🇪 BE 30 - TanXi
+  type: vmess
+  server: 82.152.192.31
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 31 - TanXi
+  type: vmess
+  server: 82.152.192.167
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.167
+- name: 🇧🇪 BE 32 - TanXi
+  type: vmess
+  server: 82.152.192.183
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 33 - TanXi
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -321,6 +391,12 @@ proxy-groups:
   - 🇧🇪 BE 25 - TanXi
   - 🇧🇪 BE 26 - TanXi
   - 🇧🇪 BE 27 - TanXi
+  - 🇧🇪 BE 28 - TanXi
+  - 🇧🇪 BE 29 - TanXi
+  - 🇧🇪 BE 30 - TanXi
+  - 🇧🇪 BE 31 - TanXi
+  - 🇧🇪 BE 32 - TanXi
+  - 🇧🇪 BE 33 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -353,5 +429,11 @@ proxy-groups:
   - 🇧🇪 BE 25 - TanXi
   - 🇧🇪 BE 26 - TanXi
   - 🇧🇪 BE 27 - TanXi
+  - 🇧🇪 BE 28 - TanXi
+  - 🇧🇪 BE 29 - TanXi
+  - 🇧🇪 BE 30 - TanXi
+  - 🇧🇪 BE 31 - TanXi
+  - 🇧🇪 BE 32 - TanXi
+  - 🇧🇪 BE 33 - TanXi
 rules:
 - MATCH,PROXIES
