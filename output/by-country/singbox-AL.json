@@ -6,16 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - TanXi",
-        "🇺🇸 美国 (United States) 02 (家宽) - TanXi"
+        "🇦🇱 AL 01 - TanXi",
+        "🇦🇱 AL 02 - TanXi",
+        "🇦🇱 AL 03 - TanXi",
+        "🇦🇱 AL 04 - TanXi"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - TanXi",
-        "🇺🇸 美国 (United States) 02 (家宽) - TanXi"
+        "🇦🇱 AL 01 - TanXi",
+        "🇦🇱 AL 02 - TanXi",
+        "🇦🇱 AL 03 - TanXi",
+        "🇦🇱 AL 04 - TanXi"
       ],
       "url": "https://www.google.com/generate_204"
     },
