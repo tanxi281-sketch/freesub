@@ -5,16 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - TanXi
-  type: vmess
-  server: 87.82.206.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 45.38.143.210
+  port: 30584
+  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.8
+  reality-opts:
+    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+  servername: m.vk.com
+  client-fingerprint: chrome
 - name: 🇱🇻 LV 02 - TanXi
   type: vmess
   server: 87.82.206.15
@@ -25,41 +26,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇱🇻 LV 03 - TanXi
-  type: vmess
-  server: 87.82.206.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.8
-- name: 🇱🇻 LV 04 - TanXi
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 05 - TanXi
-  type: vmess
-  server: 87.82.206.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.6
-- name: 🇱🇻 LV 06 - TanXi
   type: vmess
   server: 87.82.206.15
   port: 11371
@@ -69,18 +37,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇱🇻 LV 07 - TanXi
-  type: vmess
-  server: 87.82.206.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.8
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -89,10 +46,6 @@ proxy-groups:
   - 🇱🇻 LV 01 - TanXi
   - 🇱🇻 LV 02 - TanXi
   - 🇱🇻 LV 03 - TanXi
-  - 🇱🇻 LV 04 - TanXi
-  - 🇱🇻 LV 05 - TanXi
-  - 🇱🇻 LV 06 - TanXi
-  - 🇱🇻 LV 07 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -101,9 +54,5 @@ proxy-groups:
   - 🇱🇻 LV 01 - TanXi
   - 🇱🇻 LV 02 - TanXi
   - 🇱🇻 LV 03 - TanXi
-  - 🇱🇻 LV 04 - TanXi
-  - 🇱🇻 LV 05 - TanXi
-  - 🇱🇻 LV 06 - TanXi
-  - 🇱🇻 LV 07 - TanXi
 rules:
 - MATCH,PROXIES
