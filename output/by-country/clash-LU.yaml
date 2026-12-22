@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇱🇺 LU 01 - TanXi
   type: vmess
-  server: 158.173.198.6
-  port: 11371
+  server: 158.173.198.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇺 LU 02 - TanXi
   type: vmess
   server: 158.173.198.17
@@ -35,7 +35,7 @@ proxies:
   udp: true
 - name: 🇱🇺 LU 04 - TanXi
   type: vmess
-  server: 158.173.198.15
+  server: 158.173.198.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -46,18 +46,18 @@ proxies:
   servername: ''
 - name: 🇱🇺 LU 05 - TanXi
   type: vmess
-  server: 158.173.198.8
-  port: 1270
+  server: 158.173.198.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇱🇺 LU 06 - TanXi
   type: vmess
-  server: 158.173.198.17
+  server: 158.173.198.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
