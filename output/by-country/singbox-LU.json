@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇺 LU 01 - TanXi"
+        "🇱🇺 LU 01 - TanXi",
+        "🇱🇺 LU 02 - TanXi",
+        "🇱🇺 LU 03 - TanXi",
+        "🇱🇺 LU 04 - TanXi"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇺 LU 01 - TanXi"
+        "🇱🇺 LU 01 - TanXi",
+        "🇱🇺 LU 02 - TanXi",
+        "🇱🇺 LU 03 - TanXi",
+        "🇱🇺 LU 04 - TanXi"
       ],
       "url": "https://www.google.com/generate_204"
     },

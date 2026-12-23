@@ -6,14 +6,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇹 PT 01 - TanXi"
+        "🇵🇹 PT 01 - TanXi",
+        "🇵🇹 PT 02 - TanXi",
+        "🇵🇹 PT 03 - TanXi",
+        "🇵🇹 PT 04 - TanXi",
+        "🇵🇹 PT 05 - TanXi",
+        "🇵🇹 PT 06 - TanXi"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇹 PT 01 - TanXi"
+        "🇵🇹 PT 01 - TanXi",
+        "🇵🇹 PT 02 - TanXi",
+        "🇵🇹 PT 03 - TanXi",
+        "🇵🇹 PT 04 - TanXi",
+        "🇵🇹 PT 05 - TanXi",
+        "🇵🇹 PT 06 - TanXi"
       ],
       "url": "https://www.google.com/generate_204"
     },

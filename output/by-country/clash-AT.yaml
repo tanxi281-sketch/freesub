@@ -12,6 +12,31 @@ proxies:
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
 - name: 🇦🇹 AT 02 - TanXi
+  type: ss
+  server: 31.77.117.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 03 - TanXi
+  type: ss
+  server: 154.47.19.38
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 04 - TanXi
+  type: vmess
+  server: 31.77.117.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 05 - TanXi
   type: vmess
   server: 154.47.19.225
   port: 1270
@@ -22,9 +47,38 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇦🇹 AT 03 - TanXi
+- name: 🇦🇹 AT 06 - TanXi
   type: vmess
-  server: 82.110.60.26
+  server: 82.110.60.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 07 - TanXi
+  type: ss
+  server: 154.47.19.43
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 08 - TanXi
+  type: vmess
+  server: 82.110.60.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 09 - TanXi
+  type: vmess
+  server: 31.77.117.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -32,10 +86,28 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.60.26
-- name: 🇦🇹 AT 04 - TanXi
+  servername: None
+- name: 🇦🇹 AT 10 - TanXi
+  type: ss
+  server: 154.47.19.33
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 11 - TanXi
   type: vmess
-  server: 82.110.60.26
+  server: 82.110.60.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 12 - TanXi
+  type: vmess
+  server: 95.177.87.46
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -43,14 +115,98 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.60.26
-- name: 🇦🇹 AT 05 - TanXi
+  servername: ''
+- name: 🇦🇹 AT 13 - TanXi
+  type: vmess
+  server: 31.77.117.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 14 - TanXi
+  type: vmess
+  server: 82.110.60.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 15 - TanXi
+  type: vmess
+  server: 82.110.60.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 16 - TanXi
   type: ss
   server: 82.110.60.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇹 AT 17 - TanXi
+  type: vmess
+  server: 82.110.60.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.60.89
+- name: 🇦🇹 AT 18 - TanXi
+  type: vmess
+  server: 154.47.19.226
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 19 - TanXi
+  type: vmess
+  server: 82.110.60.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇦🇹 AT 20 - TanXi
+  type: ss
+  server: 154.47.19.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 21 - TanXi
+  type: vmess
+  server: 82.110.60.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,6 +217,22 @@ proxy-groups:
   - 🇦🇹 AT 03 - TanXi
   - 🇦🇹 AT 04 - TanXi
   - 🇦🇹 AT 05 - TanXi
+  - 🇦🇹 AT 06 - TanXi
+  - 🇦🇹 AT 07 - TanXi
+  - 🇦🇹 AT 08 - TanXi
+  - 🇦🇹 AT 09 - TanXi
+  - 🇦🇹 AT 10 - TanXi
+  - 🇦🇹 AT 11 - TanXi
+  - 🇦🇹 AT 12 - TanXi
+  - 🇦🇹 AT 13 - TanXi
+  - 🇦🇹 AT 14 - TanXi
+  - 🇦🇹 AT 15 - TanXi
+  - 🇦🇹 AT 16 - TanXi
+  - 🇦🇹 AT 17 - TanXi
+  - 🇦🇹 AT 18 - TanXi
+  - 🇦🇹 AT 19 - TanXi
+  - 🇦🇹 AT 20 - TanXi
+  - 🇦🇹 AT 21 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,5 +243,21 @@ proxy-groups:
   - 🇦🇹 AT 03 - TanXi
   - 🇦🇹 AT 04 - TanXi
   - 🇦🇹 AT 05 - TanXi
+  - 🇦🇹 AT 06 - TanXi
+  - 🇦🇹 AT 07 - TanXi
+  - 🇦🇹 AT 08 - TanXi
+  - 🇦🇹 AT 09 - TanXi
+  - 🇦🇹 AT 10 - TanXi
+  - 🇦🇹 AT 11 - TanXi
+  - 🇦🇹 AT 12 - TanXi
+  - 🇦🇹 AT 13 - TanXi
+  - 🇦🇹 AT 14 - TanXi
+  - 🇦🇹 AT 15 - TanXi
+  - 🇦🇹 AT 16 - TanXi
+  - 🇦🇹 AT 17 - TanXi
+  - 🇦🇹 AT 18 - TanXi
+  - 🇦🇹 AT 19 - TanXi
+  - 🇦🇹 AT 20 - TanXi
+  - 🇦🇹 AT 21 - TanXi
 rules:
 - MATCH,PROXIES
