@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - TanXi
   type: vmess
-  server: 151.247.78.6
+  server: 151.247.78.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,18 +17,7 @@ proxies:
   servername: None
 - name: 🇪🇸 西班牙 (Spain) 02 - TanXi
   type: vmess
-  server: 93.177.115.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 93.177.115.96
-- name: 🇪🇸 西班牙 (Spain) 03 - TanXi
-  type: vmess
-  server: 151.247.78.53
+  server: 151.247.78.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -37,14 +26,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇪🇸 西班牙 (Spain) 04 - TanXi
+- name: 🇪🇸 西班牙 (Spain) 03 - TanXi
   type: ss
-  server: 93.177.115.63
+  server: 93.177.115.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 05 - TanXi
+- name: 🇪🇸 西班牙 (Spain) 04 - TanXi
   type: vmess
   server: 151.247.78.15
   port: 11371
@@ -55,10 +44,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.247.78.15
-- name: 🇪🇸 西班牙 (Spain) 06 - TanXi
+- name: 🇪🇸 西班牙 (Spain) 05 - TanXi
   type: vmess
-  server: 151.247.78.42
-  port: 11371
+  server: 151.247.78.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -66,9 +55,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇪🇸 西班牙 (Spain) 06 - TanXi
+  type: ss
+  server: 93.177.115.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇪🇸 西班牙 (Spain) 07 - TanXi
   type: ss
-  server: 93.177.115.9
+  server: 93.177.115.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -82,7 +78,7 @@ proxies:
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 09 - TanXi
   type: vmess
-  server: 80.174.120.6
+  server: 93.177.115.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -90,18 +86,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 93.177.115.33
 - name: 🇪🇸 西班牙 (Spain) 10 - TanXi
   type: vmess
-  server: 80.174.120.17
-  port: 1270
+  server: 93.177.115.78
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 93.177.115.78
 - name: 🇪🇸 西班牙 (Spain) 11 - TanXi
   type: ss
   server: 108.181.121.170
@@ -122,43 +118,7 @@ proxies:
   servername: 151.247.78.51
 - name: 🇪🇸 西班牙 (Spain) 13 - TanXi
   type: vmess
-  server: 151.247.78.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.78.42
-- name: 🇪🇸 西班牙 (Spain) 14 - TanXi
-  type: ss
-  server: 93.177.115.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 15 - TanXi
-  type: vmess
-  server: 93.177.115.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 93.177.115.24
-- name: 🇪🇸 西班牙 (Spain) 16 - TanXi
-  type: ss
-  server: 93.177.115.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 17 - TanXi
-  type: vmess
-  server: 151.247.78.71
+  server: 151.247.78.53
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -167,68 +127,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇪🇸 西班牙 (Spain) 18 - TanXi
-  type: vmess
-  server: 93.177.115.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 93.177.115.78
-- name: 🇪🇸 西班牙 (Spain) 19 - TanXi
+- name: 🇪🇸 西班牙 (Spain) 14 - TanXi
   type: ss
-  server: 93.177.115.99
+  server: 93.177.115.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 20 - TanXi
-  type: ss
-  server: 93.177.115.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 21 - TanXi
-  type: ss
-  server: 93.177.115.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 22 - TanXi
-  type: ss
-  server: 80.174.120.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 23 - TanXi
-  type: vmess
-  server: 151.247.78.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.78.78
-- name: 🇪🇸 西班牙 (Spain) 24 - TanXi
-  type: vmess
-  server: 93.177.115.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 93.177.115.33
-- name: 🇪🇸 西班牙 (Spain) 25 - TanXi
+- name: 🇪🇸 西班牙 (Spain) 15 - TanXi
   type: vmess
   server: 80.174.120.17
   port: 1270
@@ -239,9 +145,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇸 西班牙 (Spain) 26 - TanXi
+- name: 🇪🇸 西班牙 (Spain) 16 - TanXi
+  type: ss
+  server: 93.177.115.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 17 - TanXi
+  type: ss
+  server: 93.177.115.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 18 - TanXi
   type: vmess
-  server: 151.247.78.24
+  server: 93.177.115.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -249,19 +169,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.78.24
-- name: 🇪🇸 西班牙 (Spain) 27 - TanXi
-  type: vmess
-  server: 151.247.78.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇪🇸 西班牙 (Spain) 28 - TanXi
+  servername: 93.177.115.24
+- name: 🇪🇸 西班牙 (Spain) 19 - TanXi
   type: vmess
   server: 151.247.78.60
   port: 11371
@@ -272,6 +181,97 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇪🇸 西班牙 (Spain) 20 - TanXi
+  type: vmess
+  server: 151.247.78.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.78.24
+- name: 🇪🇸 西班牙 (Spain) 21 - TanXi
+  type: ss
+  server: 93.177.115.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 22 - TanXi
+  type: vmess
+  server: 80.174.120.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇸 西班牙 (Spain) 23 - TanXi
+  type: vmess
+  server: 93.177.115.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 93.177.115.96
+- name: 🇪🇸 西班牙 (Spain) 24 - TanXi
+  type: vmess
+  server: 80.174.120.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇸 西班牙 (Spain) 25 - TanXi
+  type: vmess
+  server: 151.247.78.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.78.42
+- name: 🇪🇸 西班牙 (Spain) 26 - TanXi
+  type: ss
+  server: 80.174.120.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 27 - TanXi
+  type: vmess
+  server: 151.247.78.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇸 西班牙 (Spain) 28 - TanXi
+  type: vmess
+  server: 151.247.78.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.78.78
 proxy-groups:
 - name: PROXIES
   type: select
