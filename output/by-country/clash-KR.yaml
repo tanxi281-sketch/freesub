@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 - TanXi
   type: vmess
-  server: 158.247.225.206
+  server: 141.164.34.105
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,45 +14,39 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 141.164.34.105
 - name: 🇰🇷 韩国 (South Korea) 02 - TanXi
-  type: vmess
-  server: 158.247.233.85
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 141.164.54.56
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.247.233.85
 - name: 🇰🇷 韩国 (South Korea) 03 - TanXi
   type: vmess
-  server: 158.247.233.85
-  port: 11371
+  server: 141.164.37.134
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 141.164.37.134
 - name: 🇰🇷 韩国 (South Korea) 04 - TanXi
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  type: vmess
+  server: 141.164.34.105
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
+  servername: xmfhlpy.com
 - name: 🇰🇷 韩国 (South Korea) 05 - TanXi
   type: vmess
-  server: 141.164.54.56
+  server: 158.247.233.85
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -63,44 +57,8 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 06 - TanXi
   type: vmess
-  server: 158.247.225.206
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.247.225.206
-- name: 🇰🇷 韩国 (South Korea) 07 - TanXi
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇰🇷 韩国 (South Korea) 08 - TanXi
-  type: ss
   server: 141.164.34.105
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国 (South Korea) 09 - TanXi
-  type: ss
-  server: 141.164.54.56
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇷 韩国 (South Korea) 10 - TanXi
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -108,10 +66,53 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇷 韩国 (South Korea) 11 - TanXi
+- name: 🇰🇷 韩国 (South Korea) 07 - TanXi
+  type: vmess
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 08 - TanXi
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.247.233.85
+- name: 🇰🇷 韩国 (South Korea) 09 - TanXi
   type: vmess
   server: 158.247.225.206
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 10 - TanXi
+  type: vmess
+  server: 129.154.61.196
+  port: 800
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 11 - TanXi
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -129,8 +130,78 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 141.164.54.56
 - name: 🇰🇷 韩国 (South Korea) 13 - TanXi
+  type: vmess
+  server: 141.164.37.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 14 - TanXi
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 15 - TanXi
+  type: vmess
+  server: 132.145.80.230
+  port: 80
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: 132.145.80.230
+- name: 🇰🇷 韩国 (South Korea) 16 - TanXi
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 17 - TanXi
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇰🇷 韩国 (South Korea) 18 - TanXi
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 19 - TanXi
   type: vless
   server: 152.69.226.63
   port: 25555
@@ -143,72 +214,6 @@ proxies:
     path: /
     headers:
       Host: 152.69.226.63
-- name: 🇰🇷 韩国 (South Korea) 14 - TanXi
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇰🇷 韩国 (South Korea) 15 - TanXi
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 16 - TanXi
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 17 - TanXi
-  type: vmess
-  server: 158.247.233.85
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 18 - TanXi
-  type: vmess
-  server: 141.164.54.56
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇰🇷 韩国 (South Korea) 19 - TanXi
-  type: vmess
-  server: 141.164.37.134
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇰🇷 韩国 (South Korea) 20 - TanXi
   type: vmess
   server: 141.164.34.105
@@ -222,6 +227,17 @@ proxies:
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 21 - TanXi
   type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇰🇷 韩国 (South Korea) 22 - TanXi
+  type: vmess
   server: 141.164.37.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -230,20 +246,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇰🇷 韩国 (South Korea) 22 - TanXi
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.69.226.63
+  servername: None
 - name: 🇰🇷 韩国 (South Korea) 23 - TanXi
   type: vmess
   server: 141.164.37.134
@@ -256,20 +259,22 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇷 韩国 (South Korea) 24 - TanXi
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: ''
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
 - name: 🇰🇷 韩国 (South Korea) 25 - TanXi
   type: vmess
-  server: 141.164.54.56
-  port: 11371
+  server: 158.247.225.206
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -281,6 +286,90 @@ proxies:
   type: vmess
   server: 158.247.225.206
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 27 - TanXi
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 28 - TanXi
+  type: ss
+  server: 141.164.37.134
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 29 - TanXi
+  type: ss
+  server: 141.164.34.105
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇷 韩国 (South Korea) 30 - TanXi
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 31 - TanXi
+  type: vmess
+  server: 158.247.233.85
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇷 韩国 (South Korea) 32 - TanXi
+  type: vmess
+  server: 158.247.225.206
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.247.225.206
+- name: 🇰🇷 韩国 (South Korea) 33 - TanXi
+  type: vless
+  server: 152.69.226.63
+  port: 25555
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 152.69.226.63
+- name: 🇰🇷 韩国 (South Korea) 34 - TanXi
+  type: vmess
+  server: 141.164.54.56
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -319,6 +408,14 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 24 - TanXi
   - 🇰🇷 韩国 (South Korea) 25 - TanXi
   - 🇰🇷 韩国 (South Korea) 26 - TanXi
+  - 🇰🇷 韩国 (South Korea) 27 - TanXi
+  - 🇰🇷 韩国 (South Korea) 28 - TanXi
+  - 🇰🇷 韩国 (South Korea) 29 - TanXi
+  - 🇰🇷 韩国 (South Korea) 30 - TanXi
+  - 🇰🇷 韩国 (South Korea) 31 - TanXi
+  - 🇰🇷 韩国 (South Korea) 32 - TanXi
+  - 🇰🇷 韩国 (South Korea) 33 - TanXi
+  - 🇰🇷 韩国 (South Korea) 34 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -350,5 +447,13 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 24 - TanXi
   - 🇰🇷 韩国 (South Korea) 25 - TanXi
   - 🇰🇷 韩国 (South Korea) 26 - TanXi
+  - 🇰🇷 韩国 (South Korea) 27 - TanXi
+  - 🇰🇷 韩国 (South Korea) 28 - TanXi
+  - 🇰🇷 韩国 (South Korea) 29 - TanXi
+  - 🇰🇷 韩国 (South Korea) 30 - TanXi
+  - 🇰🇷 韩国 (South Korea) 31 - TanXi
+  - 🇰🇷 韩国 (South Korea) 32 - TanXi
+  - 🇰🇷 韩国 (South Korea) 33 - TanXi
+  - 🇰🇷 韩国 (South Korea) 34 - TanXi
 rules:
 - MATCH,PROXIES
