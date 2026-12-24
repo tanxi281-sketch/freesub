@@ -5,30 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - TanXi
-  type: vmess
-  server: 91.134.82.254
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 178.92.58.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.134.82.254
 - name: 🇫🇷 法国 (France) 02 - TanXi
   type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 162.19.82.57
-- name: 🇫🇷 法国 (France) 03 - TanXi
-  type: vmess
-  server: 178.92.58.24
+  server: 38.109.228.67
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -37,140 +22,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 04 - TanXi
-  type: vless
-  server: 52.85.97.201
-  port: 443
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dh4vwwgmsx80v.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /Cpanel/logs/api/key65456454564
-    headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-- name: 🇫🇷 法国 (France) 05 - TanXi
-  type: vmess
-  server: 46.105.222.155
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 06 - TanXi
+- name: 🇫🇷 法国 (France) 03 - TanXi
   type: ss
   server: 178.92.58.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 07 - TanXi
-  type: vmess
-  server: 178.93.91.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.91.8
-- name: 🇫🇷 法国 (France) 08 - TanXi
-  type: vmess
-  server: 178.93.91.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 09 - TanXi
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 10 - TanXi
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 11 - TanXi
-  type: vless
-  server: 52.85.97.122
+- name: 🇫🇷 法国 (France) 04 - TanXi
+  type: ss
+  server: 23.162.152.245
   port: 443
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dh4vwwgmsx80v.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /Cpanel/logs/api/key65456454564
-    headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-- name: 🇫🇷 法国 (France) 12 - TanXi
+- name: 🇫🇷 法国 (France) 05 - TanXi
   type: vmess
-  server: 178.92.58.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 57.131.151.126
+  port: 4443
+  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: 178.92.58.44
-- name: 🇫🇷 法国 (France) 13 - TanXi
-  type: vmess
-  server: 91.134.35.39
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 14 - TanXi
-  type: ss
-  server: 38.109.228.110
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 15 - TanXi
-  type: ss
-  server: 79.137.99.183
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 16 - TanXi
-  type: ss
-  server: 38.109.228.210
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 17 - TanXi
+- name: 🇫🇷 法国 (France) 06 - TanXi
   type: vmess
   server: 91.134.54.237
   port: 1270
@@ -181,41 +57,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇷 法国 (France) 18 - TanXi
-  type: vmess
-  server: 167.17.64.39
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇫🇷 法国 (France) 07 - TanXi
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 19 - TanXi
+- name: 🇫🇷 法国 (France) 08 - TanXi
   type: ss
   server: 178.92.58.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 20 - TanXi
-  type: vless
-  server: 52.85.97.211
-  port: 443
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dh4vwwgmsx80v.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /Cpanel/logs/api/key65456454564
-    headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-- name: 🇫🇷 法国 (France) 21 - TanXi
+- name: 🇫🇷 法国 (France) 09 - TanXi
   type: vmess
-  server: 46.105.222.153
+  server: 46.105.222.155
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -223,10 +81,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 46.105.222.153
-- name: 🇫🇷 法国 (France) 22 - TanXi
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 10 - TanXi
   type: vmess
-  server: 178.92.58.24
+  server: 91.134.82.254
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -234,40 +92,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 23 - TanXi
-  type: ss
-  server: 23.162.152.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
-  udp: true
-- name: 🇫🇷 法国 (France) 24 - TanXi
-  type: ss
-  server: 38.109.228.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 25 - TanXi
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 26 - TanXi
-  type: vmess
-  server: 178.93.91.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.93.91.17
-- name: 🇫🇷 法国 (France) 27 - TanXi
+  servername: 91.134.82.254
+- name: 🇫🇷 法国 (France) 11 - TanXi
   type: vmess
   server: 167.17.64.54
   port: 1270
@@ -277,17 +103,35 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 28 - TanXi
+  servername: ''
+- name: 🇫🇷 法国 (France) 12 - TanXi
+  type: ss
+  server: 79.127.134.247
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 13 - TanXi
   type: ss
   server: 167.17.64.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 29 - TanXi
+- name: 🇫🇷 法国 (France) 14 - TanXi
   type: vmess
-  server: 178.92.58.8
+  server: 91.134.35.39
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇷 法国 (France) 15 - TanXi
+  type: vmess
+  server: 38.109.228.21
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -295,8 +139,51 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.92.58.8
-- name: 🇫🇷 法国 (France) 30 - TanXi
+  servername: ''
+- name: 🇫🇷 法国 (France) 16 - TanXi
+  type: vmess
+  server: 57.131.151.126
+  port: 4443
+  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 17 - TanXi
+  type: vmess
+  server: 79.137.99.183
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 18 - TanXi
+  type: vmess
+  server: 178.92.58.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.92.58.44
+- name: 🇫🇷 法国 (France) 19 - TanXi
+  type: vmess
+  server: 91.134.35.19
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇷 法国 (France) 20 - TanXi
   type: vmess
   server: 178.92.58.33
   port: 11371
@@ -307,16 +194,55 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇷 法国 (France) 31 - TanXi
+- name: 🇫🇷 法国 (France) 21 - TanXi
   type: ss
-  server: 79.127.134.247
+  server: 172.99.189.142
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 32 - TanXi
+- name: 🇫🇷 法国 (France) 22 - TanXi
   type: vmess
-  server: 38.109.228.232
+  server: 162.19.82.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 23 - TanXi
+  type: ss
+  server: 38.109.228.210
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 24 - TanXi
+  type: ss
+  server: 167.17.64.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 25 - TanXi
+  type: ss
+  server: 38.109.228.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 26 - TanXi
+  type: ss
+  server: 38.109.228.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 27 - TanXi
+  type: vmess
+  server: 38.109.228.180
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -325,9 +251,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 33 - TanXi
+- name: 🇫🇷 法国 (France) 28 - TanXi
   type: vmess
-  server: 46.105.222.155
+  server: 57.131.151.126
+  port: 4443
+  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 29 - TanXi
+  type: ss
+  server: 91.134.82.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 30 - TanXi
+  type: vmess
+  server: 162.19.82.57
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -335,8 +278,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 46.105.222.155
-- name: 🇫🇷 法国 (France) 34 - TanXi
+  servername: None
+- name: 🇫🇷 法国 (France) 31 - TanXi
   type: vless
   server: ov-france1.09vpn.com
   port: 80
@@ -349,34 +292,69 @@ proxies:
     path: /vless/
     headers:
       Host: ov-france1.09vpn.com
-- name: 🇫🇷 法国 (France) 35 - TanXi
+- name: 🇫🇷 法国 (France) 32 - TanXi
+  type: vmess
+  server: 57.131.151.126
+  port: 4443
+  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 33 - TanXi
+  type: vmess
+  server: 167.17.64.39
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 34 - TanXi
   type: ss
-  server: 38.109.228.144
+  server: 167.17.64.175
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇫🇷 法国 (France) 35 - TanXi
+  type: vmess
+  server: 23.162.152.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇫🇷 法国 (France) 36 - TanXi
   type: vmess
-  server: 46.105.222.157
-  port: 1270
+  server: 57.131.151.126
+  port: 4443
+  uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 37 - TanXi
+  type: vmess
+  server: 178.92.58.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 46.105.222.157
-- name: 🇫🇷 法国 (France) 37 - TanXi
-  type: ss
-  server: 167.17.64.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: None
 - name: 🇫🇷 法国 (France) 38 - TanXi
   type: vmess
-  server: 46.105.222.156
+  server: 167.17.64.54
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -384,7 +362,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 46.105.222.156
+  servername: xmfhlpy.com
 - name: 🇫🇷 法国 (France) 39 - TanXi
   type: ss
   server: 167.17.64.87
@@ -394,113 +372,12 @@ proxies:
   udp: true
 - name: 🇫🇷 法国 (France) 40 - TanXi
   type: ss
-  server: 23.162.152.22
+  server: 38.109.228.110
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 41 - TanXi
-  type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 42 - TanXi
-  type: vmess
-  server: 178.92.58.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.92.58.33
-- name: 🇫🇷 法国 (France) 43 - TanXi
-  type: vmess
-  server: 79.137.99.183
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 44 - TanXi
-  type: ss
-  server: 91.134.82.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 45 - TanXi
-  type: vmess
-  server: 172.99.189.239
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 46 - TanXi
-  type: vmess
-  server: 23.162.152.28
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 47 - TanXi
-  type: vmess
-  server: 91.134.35.19
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 48 - TanXi
-  type: vmess
-  server: 178.92.58.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 49 - TanXi
-  type: ss
-  server: 178.92.58.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 50 - TanXi
-  type: vless
-  server: 52.85.97.4
-  port: 443
-  uuid: cf140a83-9a10-4ab8-bfd4-9742b9a449e4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dh4vwwgmsx80v.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /Cpanel/logs/api/key65456454564
-    headers:
-      Host: dh4vwwgmsx80v.cloudfront.net
-- name: 🇫🇷 法国 (France) 51 - TanXi
   type: vmess
   server: 167.17.64.193
   port: 1270
@@ -557,16 +434,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 39 - TanXi
   - 🇫🇷 法国 (France) 40 - TanXi
   - 🇫🇷 法国 (France) 41 - TanXi
-  - 🇫🇷 法国 (France) 42 - TanXi
-  - 🇫🇷 法国 (France) 43 - TanXi
-  - 🇫🇷 法国 (France) 44 - TanXi
-  - 🇫🇷 法国 (France) 45 - TanXi
-  - 🇫🇷 法国 (France) 46 - TanXi
-  - 🇫🇷 法国 (France) 47 - TanXi
-  - 🇫🇷 法国 (France) 48 - TanXi
-  - 🇫🇷 法国 (France) 49 - TanXi
-  - 🇫🇷 法国 (France) 50 - TanXi
-  - 🇫🇷 法国 (France) 51 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -613,15 +480,5 @@ proxy-groups:
   - 🇫🇷 法国 (France) 39 - TanXi
   - 🇫🇷 法国 (France) 40 - TanXi
   - 🇫🇷 法国 (France) 41 - TanXi
-  - 🇫🇷 法国 (France) 42 - TanXi
-  - 🇫🇷 法国 (France) 43 - TanXi
-  - 🇫🇷 法国 (France) 44 - TanXi
-  - 🇫🇷 法国 (France) 45 - TanXi
-  - 🇫🇷 法国 (France) 46 - TanXi
-  - 🇫🇷 法国 (France) 47 - TanXi
-  - 🇫🇷 法国 (France) 48 - TanXi
-  - 🇫🇷 法国 (France) 49 - TanXi
-  - 🇫🇷 法国 (France) 50 - TanXi
-  - 🇫🇷 法国 (France) 51 - TanXi
 rules:
 - MATCH,PROXIES
