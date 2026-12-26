@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - TanXi
   type: vless
-  server: 172.67.161.104
+  server: www.npmjs.com
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -20,8 +20,8 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🇮🇩 ID 02 - TanXi
   type: vmess
-  server: 87.229.48.8
-  port: 1270
+  server: 87.229.48.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,7 +39,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 04 - TanXi
   type: vmess
   server: 87.229.48.8
@@ -50,18 +50,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 05 - TanXi
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 06 - TanXi
   type: vmess
   server: 87.229.48.6
@@ -72,19 +72,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 07 - TanXi
-  type: vmess
-  server: 87.229.48.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.229.48.17
-- name: 🇮🇩 ID 08 - TanXi
   type: vmess
   server: 87.229.48.15
   port: 11371
@@ -95,7 +84,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 09 - TanXi
+- name: 🇮🇩 ID 08 - TanXi
   type: vmess
   server: 87.229.48.15
   port: 11371
@@ -106,13 +95,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇮🇩 ID 10 - TanXi
-  type: ss
-  server: 87.229.48.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇩 ID 09 - TanXi
+  type: vmess
+  server: 87.229.48.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇩 ID 10 - TanXi
+  type: vmess
+  server: 87.229.48.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇩 ID 11 - TanXi
   type: vmess
   server: 87.229.48.8
@@ -123,24 +127,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇮🇩 ID 12 - TanXi
-  type: vless
-  server: www.garmin.com
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  type: vmess
+  server: 87.229.48.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 13 - TanXi
   type: vmess
-  server: 87.229.48.8
+  server: 87.229.48.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -160,116 +161,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 15 - TanXi
-  type: vmess
-  server: 87.229.48.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 16 - TanXi
-  type: vmess
-  server: 87.229.48.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 17 - TanXi
-  type: vmess
-  server: 87.229.48.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 18 - TanXi
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 19 - TanXi
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 20 - TanXi
-  type: vmess
-  server: 87.229.48.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 21 - TanXi
-  type: vmess
-  server: 87.229.48.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 22 - TanXi
-  type: vmess
-  server: 87.229.48.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 23 - TanXi
-  type: vmess
-  server: 87.229.48.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 24 - TanXi
-  type: vmess
-  server: 87.229.48.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.229.48.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -289,16 +180,6 @@ proxy-groups:
   - 🇮🇩 ID 12 - TanXi
   - 🇮🇩 ID 13 - TanXi
   - 🇮🇩 ID 14 - TanXi
-  - 🇮🇩 ID 15 - TanXi
-  - 🇮🇩 ID 16 - TanXi
-  - 🇮🇩 ID 17 - TanXi
-  - 🇮🇩 ID 18 - TanXi
-  - 🇮🇩 ID 19 - TanXi
-  - 🇮🇩 ID 20 - TanXi
-  - 🇮🇩 ID 21 - TanXi
-  - 🇮🇩 ID 22 - TanXi
-  - 🇮🇩 ID 23 - TanXi
-  - 🇮🇩 ID 24 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -318,15 +199,5 @@ proxy-groups:
   - 🇮🇩 ID 12 - TanXi
   - 🇮🇩 ID 13 - TanXi
   - 🇮🇩 ID 14 - TanXi
-  - 🇮🇩 ID 15 - TanXi
-  - 🇮🇩 ID 16 - TanXi
-  - 🇮🇩 ID 17 - TanXi
-  - 🇮🇩 ID 18 - TanXi
-  - 🇮🇩 ID 19 - TanXi
-  - 🇮🇩 ID 20 - TanXi
-  - 🇮🇩 ID 21 - TanXi
-  - 🇮🇩 ID 22 - TanXi
-  - 🇮🇩 ID 23 - TanXi
-  - 🇮🇩 ID 24 - TanXi
 rules:
 - MATCH,PROXIES
