@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇷 HR 01 - TanXi"
+        "🇭🇷 HR 01 - TanXi",
+        "🇭🇷 HR 02 - TanXi",
+        "🇭🇷 HR 03 - TanXi",
+        "🇭🇷 HR 04 - TanXi"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇷 HR 01 - TanXi"
+        "🇭🇷 HR 01 - TanXi",
+        "🇭🇷 HR 02 - TanXi",
+        "🇭🇷 HR 03 - TanXi",
+        "🇭🇷 HR 04 - TanXi"
       ],
       "url": "https://www.google.com/generate_204"
     },
