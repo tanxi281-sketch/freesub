@@ -6,16 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - TanXi",
-        "🇺🇸 美国 (United States) 02 (家宽) - TanXi"
+        "🇱🇺 LU 01 (家宽) - TanXi",
+        "🇻🇳 VN 02 (家宽) - TanXi"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - TanXi",
-        "🇺🇸 美国 (United States) 02 (家宽) - TanXi"
+        "🇱🇺 LU 01 (家宽) - TanXi",
+        "🇻🇳 VN 02 (家宽) - TanXi"
       ],
       "url": "https://www.google.com/generate_204"
     },
