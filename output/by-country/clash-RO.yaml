@@ -37,13 +37,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇴 RO 04 - TanXi
-  type: ss
-  server: 149.102.239.195
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,7 +45,6 @@ proxy-groups:
   - 🇷🇴 RO 01 - TanXi
   - 🇷🇴 RO 02 - TanXi
   - 🇷🇴 RO 03 - TanXi
-  - 🇷🇴 RO 04 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +53,5 @@ proxy-groups:
   - 🇷🇴 RO 01 - TanXi
   - 🇷🇴 RO 02 - TanXi
   - 🇷🇴 RO 03 - TanXi
-  - 🇷🇴 RO 04 - TanXi
 rules:
 - MATCH,PROXIES

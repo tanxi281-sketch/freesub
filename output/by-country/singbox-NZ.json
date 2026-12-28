@@ -7,9 +7,7 @@
       "outbounds": [
         "auto",
         "🇳🇿 NZ 01 - TanXi",
-        "🇳🇿 NZ 02 - TanXi",
-        "🇳🇿 NZ 03 - TanXi",
-        "🇳🇿 NZ 04 - TanXi"
+        "🇳🇿 NZ 02 - TanXi"
       ]
     },
     {
@@ -17,9 +15,7 @@
       "tag": "auto",
       "outbounds": [
         "🇳🇿 NZ 01 - TanXi",
-        "🇳🇿 NZ 02 - TanXi",
-        "🇳🇿 NZ 03 - TanXi",
-        "🇳🇿 NZ 04 - TanXi"
+        "🇳🇿 NZ 02 - TanXi"
       ],
       "url": "https://www.google.com/generate_204"
     },

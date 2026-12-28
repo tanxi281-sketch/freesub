@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - TanXi
   type: vmess
-  server: 151.242.20.15
-  port: 11371
+  server: 151.242.20.26
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.242.20.26
 - name: 🇲🇽 MX 02 - TanXi
   type: vmess
   server: 151.242.20.26
@@ -27,12 +27,16 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇲🇽 MX 03 - TanXi
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.242.20.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.20.26
 - name: 🇲🇽 MX 04 - TanXi
   type: vmess
   server: 151.242.20.24
@@ -55,13 +59,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.33
-- name: 🇲🇽 MX 06 - TanXi
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -72,7 +69,6 @@ proxy-groups:
   - 🇲🇽 MX 03 - TanXi
   - 🇲🇽 MX 04 - TanXi
   - 🇲🇽 MX 05 - TanXi
-  - 🇲🇽 MX 06 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -83,6 +79,5 @@ proxy-groups:
   - 🇲🇽 MX 03 - TanXi
   - 🇲🇽 MX 04 - TanXi
   - 🇲🇽 MX 05 - TanXi
-  - 🇲🇽 MX 06 - TanXi
 rules:
 - MATCH,PROXIES
