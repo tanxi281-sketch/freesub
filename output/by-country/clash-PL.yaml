@@ -30,6 +30,20 @@ proxies:
   skip-cert-verify: true
   servername: 178.95.224.8
 - name: 🇵🇱 PL 04 - TanXi
+  type: vless
+  server: 80.47.13.5
+  port: 8443
+  uuid: bf52369e-108b-424a-b8fb-d6fd92bfd50f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl01.importmsk.org
+  network: ws
+  ws-opts:
+    path: /api/v2/stream?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: pl01.importmsk.org
+- name: 🇵🇱 PL 05 - TanXi
   type: vmess
   server: 178.95.224.6
   port: 11371
@@ -49,6 +63,7 @@ proxy-groups:
   - 🇵🇱 PL 02 - TanXi
   - 🇵🇱 PL 03 - TanXi
   - 🇵🇱 PL 04 - TanXi
+  - 🇵🇱 PL 05 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -58,5 +73,6 @@ proxy-groups:
   - 🇵🇱 PL 02 - TanXi
   - 🇵🇱 PL 03 - TanXi
   - 🇵🇱 PL 04 - TanXi
+  - 🇵🇱 PL 05 - TanXi
 rules:
 - MATCH,PROXIES
