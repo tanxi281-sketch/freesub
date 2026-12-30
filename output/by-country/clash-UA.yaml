@@ -17,7 +17,7 @@ proxies:
   servername: 178.94.237.8
 - name: 🇺🇦 UA 02 - TanXi
   type: vmess
-  server: 178.94.237.8
+  server: 178.93.231.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 178.93.231.8
 - name: 🇺🇦 UA 03 - TanXi
   type: ss
   server: 178.93.231.9
@@ -42,7 +42,7 @@ proxies:
   udp: true
 - name: 🇺🇦 UA 05 - TanXi
   type: vmess
-  server: 178.93.231.8
+  server: 178.94.237.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,7 +50,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.93.231.8
+  servername: None
 - name: 🇺🇦 UA 06 - TanXi
   type: vmess
   server: 178.93.231.6

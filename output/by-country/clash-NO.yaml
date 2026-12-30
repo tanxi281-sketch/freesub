@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇳🇴 NO 01 - TanXi
   type: vmess
+  server: 82.40.51.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.15
+- name: 🇳🇴 NO 02 - TanXi
+  type: vmess
   server: 84.75.165.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇳🇴 NO 02 - TanXi
+- name: 🇳🇴 NO 03 - TanXi
   type: vmess
   server: 84.75.165.17
   port: 1270
@@ -26,17 +37,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇳🇴 NO 03 - TanXi
-  type: vmess
-  server: 82.40.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.40.51.15
 - name: 🇳🇴 NO 04 - TanXi
   type: vmess
   server: 84.75.165.26
@@ -61,8 +61,8 @@ proxies:
   servername: ''
 - name: 🇳🇴 NO 06 - TanXi
   type: vmess
-  server: 82.40.51.15
-  port: 11371
+  server: 84.75.165.26
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -83,8 +83,8 @@ proxies:
   servername: 84.75.165.6
 - name: 🇳🇴 NO 08 - TanXi
   type: vmess
-  server: 84.75.165.26
-  port: 1270
+  server: 82.40.51.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
