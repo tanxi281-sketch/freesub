@@ -17,6 +17,35 @@ proxies:
   servername: ''
 - name: 🇫🇮 FI 02 - TanXi
   type: vless
+  server: s.vnexjet.ir
+  port: 9443
+  uuid: VnexVpn
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s.vnexjet.ir
+- name: 🇫🇮 FI 03 - TanXi
+  type: vmess
+  server: 107.149.35.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇮 FI 04 - TanXi
+  type: vless
+  server: s.vnexjet.ir
+  port: 9443
+  uuid: VnexVpn
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s.vnexjet.ir
+- name: 🇫🇮 FI 05 - TanXi
+  type: vless
   server: f-input-1.kryvento.ir
   port: 443
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
@@ -24,7 +53,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: f-output-1.kryvento.ir
-- name: 🇫🇮 FI 03 - TanXi
+- name: 🇫🇮 FI 06 - TanXi
   type: ss
   server: 213.176.92.148
   port: 40647
@@ -39,6 +68,9 @@ proxy-groups:
   - 🇫🇮 FI 01 - TanXi
   - 🇫🇮 FI 02 - TanXi
   - 🇫🇮 FI 03 - TanXi
+  - 🇫🇮 FI 04 - TanXi
+  - 🇫🇮 FI 05 - TanXi
+  - 🇫🇮 FI 06 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -47,5 +79,8 @@ proxy-groups:
   - 🇫🇮 FI 01 - TanXi
   - 🇫🇮 FI 02 - TanXi
   - 🇫🇮 FI 03 - TanXi
+  - 🇫🇮 FI 04 - TanXi
+  - 🇫🇮 FI 05 - TanXi
+  - 🇫🇮 FI 06 - TanXi
 rules:
 - MATCH,PROXIES
