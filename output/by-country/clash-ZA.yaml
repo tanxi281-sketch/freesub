@@ -6,28 +6,6 @@ log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - TanXi
   type: vmess
-  server: 217.217.207.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇿🇦 ZA 02 - TanXi
-  type: vmess
-  server: 217.217.207.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.217.207.17
-- name: 🇿🇦 ZA 03 - TanXi
-  type: vmess
   server: 217.217.207.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,25 +15,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.8
-- name: 🇿🇦 ZA 04 - TanXi
+- name: 🇿🇦 ZA 02 - TanXi
   type: ss
   server: 102.37.156.224
   port: 443
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
-- name: 🇿🇦 ZA 05 - TanXi
-  type: vmess
-  server: 217.217.207.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.217.207.15
-- name: 🇿🇦 ZA 06 - TanXi
+- name: 🇿🇦 ZA 03 - TanXi
   type: vmess
   server: 217.217.207.15
   port: 11371
@@ -66,7 +33,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇿🇦 ZA 07 - TanXi
+- name: 🇿🇦 ZA 04 - TanXi
   type: vmess
   server: 217.217.207.17
   port: 1270
@@ -86,9 +53,6 @@ proxy-groups:
   - 🇿🇦 ZA 02 - TanXi
   - 🇿🇦 ZA 03 - TanXi
   - 🇿🇦 ZA 04 - TanXi
-  - 🇿🇦 ZA 05 - TanXi
-  - 🇿🇦 ZA 06 - TanXi
-  - 🇿🇦 ZA 07 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -98,8 +62,5 @@ proxy-groups:
   - 🇿🇦 ZA 02 - TanXi
   - 🇿🇦 ZA 03 - TanXi
   - 🇿🇦 ZA 04 - TanXi
-  - 🇿🇦 ZA 05 - TanXi
-  - 🇿🇦 ZA 06 - TanXi
-  - 🇿🇦 ZA 07 - TanXi
 rules:
 - MATCH,PROXIES
