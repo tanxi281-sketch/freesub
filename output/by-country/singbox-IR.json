@@ -6,22 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇷 IR 01 - TanXi",
-        "🇮🇷 IR 02 - TanXi",
-        "🇮🇷 IR 03 - TanXi",
-        "🇮🇷 IR 04 - TanXi",
-        "🇮🇷 IR 05 - TanXi"
+        "🇮🇷 IR 01 - TanXi"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇷 IR 01 - TanXi",
-        "🇮🇷 IR 02 - TanXi",
-        "🇮🇷 IR 03 - TanXi",
-        "🇮🇷 IR 04 - TanXi",
-        "🇮🇷 IR 05 - TanXi"
+        "🇮🇷 IR 01 - TanXi"
       ],
       "url": "https://www.google.com/generate_204"
     },

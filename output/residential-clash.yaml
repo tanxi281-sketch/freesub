@@ -4,22 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - TanXi
-  type: vmess
-  server: 126.25.69.241
-  port: 2082
-  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
-    headers:
-      Host: ''
-- name: 🇺🇸 美国 (United States) 02 (家宽) - TanXi
+- name: 🇺🇸 美国 (United States) 01 (家宽) - TanXi
   type: vless
   server: 2.27.243.120
   port: 443
@@ -28,7 +13,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - TanXi
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - TanXi
   type: vmess
   server: 103.225.22.54
   port: 56780
@@ -43,6 +28,21 @@ proxies:
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
     headers:
       Host: www.bing.com
+- name: 🇯🇵 日本 (Japan) 03 (家宽) - TanXi
+  type: vmess
+  server: 126.25.69.241
+  port: 2082
+  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+    headers:
+      Host: None
 - name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - TanXi
   type: vless
   server: 202.85.53.7
@@ -56,23 +56,39 @@ proxies:
     path: /?ed
     headers:
       Host: 202.85.53.7
+- name: 🇺🇸 美国 (United States) 05 (家宽) - TanXi
+  type: vless
+  server: 192.124.189.90
+  port: 443
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 48na9.nsgf.3b8.bc.edui.bbroot.com
+  network: ws
+  ws-opts:
+    path: /pg/li8571-f86256e9bb5299f2
+    headers:
+      Host: 48na9.nsgf.3b8.bc.edui.bbroot.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - TanXi
-  - 🇺🇸 美国 (United States) 02 (家宽) - TanXi
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - TanXi
+  - 🇺🇸 美国 (United States) 01 (家宽) - TanXi
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - TanXi
+  - 🇯🇵 日本 (Japan) 03 (家宽) - TanXi
   - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - TanXi
+  - 🇺🇸 美国 (United States) 05 (家宽) - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - TanXi
-  - 🇺🇸 美国 (United States) 02 (家宽) - TanXi
-  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - TanXi
+  - 🇺🇸 美国 (United States) 01 (家宽) - TanXi
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - TanXi
+  - 🇯🇵 日本 (Japan) 03 (家宽) - TanXi
   - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - TanXi
+  - 🇺🇸 美国 (United States) 05 (家宽) - TanXi
 rules:
 - MATCH,PROXIES
