@@ -5,95 +5,51 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 (United Kingdom) 01 - TanXi
-  type: vless
-  server: 3.10.88.113
-  port: 443
-  uuid: dc928b4f-eb57-4323-922f-431402cfb5b6
+  type: ss
+  server: 172.99.190.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws22-55f9.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj
-    headers:
-      Host: 3.10.88.113
 - name: 🇬🇧 英国 (United Kingdom) 02 - TanXi
-  type: vmess
-  server: 172.99.190.148
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 141.98.101.182
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇬🇧 英国 (United Kingdom) 03 - TanXi
-  type: vmess
-  server: 149.7.16.72
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 38.114.120.212
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇬🇧 英国 (United Kingdom) 04 - TanXi
   type: ss
-  server: 172.99.190.240
+  server: 172.99.190.13
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 05 - TanXi
   type: ss
-  server: 172.99.190.209
+  server: 172.99.190.225
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 06 - TanXi
   type: ss
-  server: 172.99.190.209
+  server: 149.7.16.30
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 07 - TanXi
-  type: ss
-  server: 172.99.190.137
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 08 - TanXi
   type: vmess
-  server: 87.82.61.87
+  server: 38.114.120.181
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.87
-- name: 🇬🇧 英国 (United Kingdom) 09 - TanXi
-  type: vmess
-  server: 87.83.1.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.83.1.24
-- name: 🇬🇧 英国 (United Kingdom) 10 - TanXi
-  type: vmess
-  server: 38.114.120.100
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -101,6 +57,43 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 08 - TanXi
+  type: vmess
+  server: 57.129.132.223
+  port: 80
+  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: google.com
+- name: 🇬🇧 英国 (United Kingdom) 09 - TanXi
+  type: vmess
+  server: 185.176.206.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 10 - TanXi
+  type: vmess
+  server: 87.82.61.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇬🇧 英国 (United Kingdom) 11 - TanXi
   type: vless
   server: 201.24.113.15
@@ -116,24 +109,6 @@ proxies:
     headers:
       Host: rockdash113.argonaft2.online
 - name: 🇬🇧 英国 (United Kingdom) 12 - TanXi
-  type: vmess
-  server: 87.82.61.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 13 - TanXi
-  type: ss
-  server: 38.114.120.191
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 14 - TanXi
   type: vless
   server: 3.10.88.113
   port: 443
@@ -147,45 +122,38 @@ proxies:
     path: /Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj
     headers:
       Host: 3.10.88.113
+- name: 🇬🇧 英国 (United Kingdom) 13 - TanXi
+  type: ss
+  server: 66.163.117.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 14 - TanXi
+  type: vmess
+  server: 57.129.132.223
+  port: 80
+  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: ''
 - name: 🇬🇧 英国 (United Kingdom) 15 - TanXi
   type: ss
-  server: 198.244.213.46
+  server: 149.7.16.32
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 16 - TanXi
-  type: ss
-  server: 149.7.16.66
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 17 - TanXi
-  type: ss
-  server: 172.99.190.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 18 - TanXi
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 19 - TanXi
-  type: ss
-  server: 149.7.16.121
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 20 - TanXi
   type: vmess
-  server: 87.82.61.69
+  server: 87.82.61.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -193,15 +161,173 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 17 - TanXi
+  type: ss
+  server: 198.244.213.46
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 18 - TanXi
+  type: ss
+  server: 82.38.31.201
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 19 - TanXi
+  type: ss
+  server: 149.7.16.85
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 20 - TanXi
+  type: ss
+  server: 149.7.16.86
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇬🇧 英国 (United Kingdom) 21 - TanXi
   type: ss
-  server: 38.114.120.154
+  server: 38.114.120.191
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 22 - TanXi
+  type: ss
+  server: 149.7.16.121
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 23 - TanXi
+  type: vmess
+  server: 172.99.190.137
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 24 - TanXi
+  type: ss
+  server: 172.99.190.137
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 25 - TanXi
+  type: ss
+  server: 82.38.31.179
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 26 - TanXi
+  type: ss
+  server: 142.202.51.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 27 - TanXi
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 28 - TanXi
+  type: vmess
+  server: 149.7.16.32
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 29 - TanXi
+  type: vmess
+  server: 149.7.16.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 30 - TanXi
+  type: ss
+  server: 158.173.134.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 31 - TanXi
+  type: vmess
+  server: 149.7.16.228
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 32 - TanXi
+  type: ss
+  server: 149.7.16.66
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 33 - TanXi
+  type: vmess
+  server: 149.7.16.66
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 34 - TanXi
+  type: ss
+  server: 172.99.190.111
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 35 - TanXi
+  type: ss
+  server: 172.99.190.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 36 - TanXi
+  type: vmess
+  server: 172.99.190.148
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 37 - TanXi
   type: vmess
   server: 87.82.61.125
   port: 1270
@@ -212,16 +338,82 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.82.61.125
-- name: 🇬🇧 英国 (United Kingdom) 23 - TanXi
+- name: 🇬🇧 英国 (United Kingdom) 38 - TanXi
+  type: vmess
+  server: 38.114.120.100
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 39 - TanXi
   type: ss
-  server: 38.114.120.125
+  server: 149.7.16.64
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 24 - TanXi
+- name: 🇬🇧 英国 (United Kingdom) 40 - TanXi
+  type: vless
+  server: 57.129.131.200
+  port: 4443
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 41 - TanXi
   type: vmess
-  server: 212.135.83.6
+  server: 149.7.16.108
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 42 - TanXi
+  type: ss
+  server: 82.38.31.203
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 43 - TanXi
+  type: ss
+  server: 172.99.190.149
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 44 - TanXi
+  type: vmess
+  server: 158.173.134.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 158.173.134.208
+- name: 🇬🇧 英国 (United Kingdom) 45 - TanXi
+  type: vmess
+  server: 87.82.61.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 46 - TanXi
+  type: vmess
+  server: 87.83.1.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -229,29 +421,54 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 25 - TanXi
+  servername: 87.83.1.24
+- name: 🇬🇧 英国 (United Kingdom) 47 - TanXi
   type: ss
-  server: 149.7.16.32
+  server: 158.173.134.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 26 - TanXi
+- name: 🇬🇧 英国 (United Kingdom) 48 - TanXi
+  type: ss
+  server: 38.114.120.125
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 49 - TanXi
   type: ss
   server: 142.202.51.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 27 - TanXi
+- name: 🇬🇧 英国 (United Kingdom) 50 - TanXi
   type: ss
-  server: 158.173.134.9
+  server: 149.7.16.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 28 - TanXi
+- name: 🇬🇧 英国 (United Kingdom) 51 - TanXi
+  type: vmess
+  server: 87.82.61.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 52 - TanXi
+  type: ss
+  server: 172.99.190.252
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 53 - TanXi
   type: vmess
   server: 87.82.61.87
   port: 11371
@@ -261,18 +478,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 29 - TanXi
-  type: ss
-  server: 38.114.120.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 30 - TanXi
+  servername: 87.82.61.87
+- name: 🇬🇧 英国 (United Kingdom) 54 - TanXi
   type: vmess
-  server: 87.82.61.24
-  port: 11371
+  server: 87.83.1.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -280,21 +490,64 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇬🇧 英国 (United Kingdom) 31 - TanXi
+- name: 🇬🇧 英国 (United Kingdom) 55 - TanXi
+  type: vmess
+  server: 87.83.1.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 56 - TanXi
   type: ss
-  server: 172.99.190.36
+  server: 82.38.31.211
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 57 - TanXi
+  type: vmess
+  server: 149.7.16.30
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 58 - TanXi
+  type: ss
+  server: 38.114.120.221
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 32 - TanXi
-  type: ss
-  server: 38.114.120.212
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 59 - TanXi
+  type: vless
+  server: 3.10.88.113
+  port: 443
+  uuid: dc928b4f-eb57-4323-922f-431402cfb5b6
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 33 - TanXi
+  tls: true
+  skip-cert-verify: true
+  servername: aws22-55f9.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=kpstb9kellqitkw6ozatix4tljfm503fbha83r6ei3jcc7me00zz1p285s2kphdj
+    headers:
+      Host: 3.10.88.113
+- name: 🇬🇧 英国 (United Kingdom) 60 - TanXi
+  type: ss
+  server: 82.38.31.195
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 61 - TanXi
   type: vless
   server: 201.24.113.15
   port: 7443
@@ -308,10 +561,28 @@ proxies:
     path: /api
     headers:
       Host: rockdash113.argonaft2.online
-- name: 🇬🇧 英国 (United Kingdom) 34 - TanXi
+- name: 🇬🇧 英国 (United Kingdom) 62 - TanXi
   type: vmess
-  server: 149.7.16.241
-  port: 1270
+  server: 212.135.83.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 63 - TanXi
+  type: ss
+  server: 38.114.120.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 64 - TanXi
+  type: vmess
+  server: 87.82.61.114
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -319,37 +590,48 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 35 - TanXi
+- name: 🇬🇧 英国 (United Kingdom) 65 - TanXi
+  type: ss
+  server: 87.82.61.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 66 - TanXi
+  type: ss
+  server: 172.99.190.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 67 - TanXi
   type: ss
   server: 172.99.190.118
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 36 - TanXi
-  type: ss
-  server: 38.114.120.152
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 68 - TanXi
+  type: vmess
+  server: 87.82.61.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 37 - TanXi
-  type: ss
-  server: 142.202.51.94
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 38 - TanXi
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.6
+- name: 🇬🇧 英国 (United Kingdom) 69 - TanXi
   type: ss
   server: 142.202.51.30
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 39 - TanXi
+- name: 🇬🇧 英国 (United Kingdom) 70 - TanXi
   type: vmess
-  server: 149.7.16.228
+  server: 83.245.45.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -358,14 +640,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇬🇧 英国 (United Kingdom) 40 - TanXi
+- name: 🇬🇧 英国 (United Kingdom) 71 - TanXi
   type: ss
-  server: 172.99.190.13
+  server: 172.99.190.252
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 41 - TanXi
+- name: 🇬🇧 英国 (United Kingdom) 72 - TanXi
   type: vless
   server: 177.202.94.2
   port: 443
@@ -377,351 +659,7 @@ proxies:
     public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
   servername: 1.1.1.1
   client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 42 - TanXi
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 43 - TanXi
-  type: ss
-  server: 172.99.190.64
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 44 - TanXi
-  type: vmess
-  server: 87.82.61.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.6
-- name: 🇬🇧 英国 (United Kingdom) 45 - TanXi
-  type: vmess
-  server: 83.245.45.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 46 - TanXi
-  type: ss
-  server: 149.7.16.86
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 47 - TanXi
-  type: vmess
-  server: 87.83.1.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 48 - TanXi
-  type: ss
-  server: 172.99.190.252
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 49 - TanXi
-  type: vmess
-  server: 149.7.16.108
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 50 - TanXi
-  type: vmess
-  server: 87.82.61.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 51 - TanXi
-  type: vmess
-  server: 38.114.120.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 52 - TanXi
-  type: vmess
-  server: 87.83.1.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 53 - TanXi
-  type: vmess
-  server: 87.85.245.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 54 - TanXi
-  type: ss
-  server: 149.7.16.30
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 55 - TanXi
-  type: ss
-  server: 172.99.190.252
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 56 - TanXi
-  type: vmess
-  server: 149.7.16.30
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 57 - TanXi
-  type: ss
-  server: 87.82.61.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 58 - TanXi
-  type: ss
-  server: 172.99.190.225
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 59 - TanXi
-  type: vmess
-  server: 87.83.1.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 60 - TanXi
-  type: vmess
-  server: 87.82.61.98
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 61 - TanXi
-  type: vmess
-  server: 172.99.190.137
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 62 - TanXi
-  type: ss
-  server: 158.173.134.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 63 - TanXi
-  type: vmess
-  server: 87.82.61.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 64 - TanXi
-  type: vmess
-  server: 149.7.16.32
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 65 - TanXi
-  type: ss
-  server: 172.99.190.111
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 66 - TanXi
-  type: vmess
-  server: 87.83.1.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 67 - TanXi
-  type: vmess
-  server: 87.83.1.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 68 - TanXi
-  type: ss
-  server: 66.163.117.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 69 - TanXi
-  type: vmess
-  server: 87.82.61.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 70 - TanXi
-  type: vmess
-  server: 149.7.16.66
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇬🇧 英国 (United Kingdom) 71 - TanXi
-  type: ss
-  server: 38.114.120.169
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 72 - TanXi
-  type: vmess
-  server: 87.82.61.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇬🇧 英国 (United Kingdom) 73 - TanXi
-  type: vless
-  server: 201.24.113.15
-  port: 7443
-  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rockdash113.argonaft2.online
-  network: ws
-  ws-opts:
-    path: /api
-    headers:
-      Host: rockdash113.argonaft2.online
-- name: 🇬🇧 英国 (United Kingdom) 74 - TanXi
-  type: ss
-  server: 142.202.51.75
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 75 - TanXi
-  type: vmess
-  server: 87.82.61.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇬🇧 英国 (United Kingdom) 76 - TanXi
-  type: ss
-  server: 149.7.16.64
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 77 - TanXi
-  type: vmess
-  server: 158.173.134.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.134.208
-- name: 🇬🇧 英国 (United Kingdom) 78 - TanXi
   type: vmess
   server: 87.85.245.8
   port: 1270
@@ -732,6 +670,60 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇬🇧 英国 (United Kingdom) 74 - TanXi
+  type: vmess
+  server: 149.7.16.228
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 75 - TanXi
+  type: vmess
+  server: 87.83.1.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 76 - TanXi
+  type: ss
+  server: 172.99.190.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 77 - TanXi
+  type: ss
+  server: 142.202.51.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 78 - TanXi
+  type: ss
+  server: 82.38.31.187
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 79 - TanXi
+  type: vmess
+  server: 38.114.120.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -815,6 +807,7 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 76 - TanXi
   - 🇬🇧 英国 (United Kingdom) 77 - TanXi
   - 🇬🇧 英国 (United Kingdom) 78 - TanXi
+  - 🇬🇧 英国 (United Kingdom) 79 - TanXi
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -898,5 +891,6 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 76 - TanXi
   - 🇬🇧 英国 (United Kingdom) 77 - TanXi
   - 🇬🇧 英国 (United Kingdom) 78 - TanXi
+  - 🇬🇧 英国 (United Kingdom) 79 - TanXi
 rules:
 - MATCH,PROXIES
